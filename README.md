@@ -20,4 +20,9 @@ I go by Ram IRL or you can call me whatever or gen or smthhhhhh online!!
 
 
 ## i love timestorm yuri slop
+
+
+<img width="220" height="110" alt="rain-bad-weather" src="https://github.com/user-attachments/assets/692b4484-23e3-440b-934c-c3301839a69d" />
+
+
 <img width="1453" height="326" alt="Drawing sketchpad (1)" src="https://github.com/user-attachments/assets/2ce3b349-580a-4b71-afef-4e9ed27f0bf7" />
