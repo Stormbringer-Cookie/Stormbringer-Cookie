@@ -4,14 +4,14 @@
 
 <mark>
 L'éclair traverse le ciel silencieux,<br>
-  
 tandis que les arbres ondulent sous sa lumière.<br>
 La nature suit son propre chemin,<br>
 et nous, on se laisse porter par le vent.
-</mark> ୨୧
+</mark> 
+୨୧
 
  ˶ˊᗜˋ˶ 
- 
+ #
 
 # [MAIN strawpage!!](https://Stormbringer-cookie.straw.page)
 
