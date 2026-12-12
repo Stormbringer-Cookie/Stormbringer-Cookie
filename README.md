@@ -14,6 +14,8 @@ et nous, on se laisse porter par le vent.
  #
 
 # [MAIN strawpage!!](https://Stormbringer-cookie.straw.page)
+<img width="709" height="414" alt="Drawing-1 sketchpad" src="https://github.com/user-attachments/assets/1258a6bb-9fa0-4069-82bf-cb0c1698082c" />
+
 
 
 ## i love timestorm yuri slop
