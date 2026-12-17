@@ -35,5 +35,9 @@ if you want you can send some to me and i'll put it on here with credits to you!
 <img width="247" height="212" alt="da7abf26-1569-4628-a2df-4cb411ffc8e5" src="https://github.com/user-attachments/assets/148902c5-06c4-4be3-8800-30b65d554ce5" /> School friend made this, She is super cool!!! Thank you so much!! I love the state property meme!! ^_^
 
 # 
+<img width="828" height="720" alt="IMG_20261217_142338" src="https://github.com/user-attachments/assets/a3b161e0-e773-457b-9be5-6e9277bc8a3b" /> 
 
+by another school friend, OMGOMGOMGMGOMGMOG I LOVE THIS!!--i am NOT always yapping about my friends bro.
+
+#
 <img width="1453" height="326" alt="Drawing sketchpad (1)" src="https://github.com/user-attachments/assets/2ce3b349-580a-4b71-afef-4e9ed27f0bf7" />
