@@ -2,7 +2,9 @@
 ୨୧
 
 
-https://github.com/user-attachments/assets/22cd881c-4b11-407e-a7b3-5e8ec7b110a6
+
+<img width="234" height="56.5" alt="fate" src="https://github.com/user-attachments/assets/6800c02b-d790-430d-be28-67139e21d9d0" />
+
 
 
 
