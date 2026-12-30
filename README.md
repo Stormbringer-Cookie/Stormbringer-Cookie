@@ -1,5 +1,4 @@
 <img width="1453" height="326" alt="Drawing sketchpad" src="https://github.com/user-attachments/assets/33204bf2-6dc8-4e3b-b98e-2c17f8163431" />
-୨୧
 
 
 
@@ -7,7 +6,7 @@
 
 
 
-
+୨୧
 <mark>
 L'éclair traverse le ciel silencieux,<br>
 tandis que les arbres ondulent sous sa lumière.<br>
